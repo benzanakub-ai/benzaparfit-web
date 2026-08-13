@@ -23,33 +23,33 @@ export default function ProductsSection() {
     <section id="products" className="py-24 relative bg-slate-950">
       
       {/* Background radial glow */}
-      <div className="absolute top-1/3 left-1/3 w-[500px] h-[500px] bg-cyan-500/5 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute top-1/3 left-1/3 w-[600px] h-[600px] bg-cyan-500/5 rounded-full blur-[140px] pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-cyan-400 text-xs font-semibold uppercase tracking-wider mb-4">
             <ShoppingBag className="w-4 h-4 text-cyan-400" />
-            <span>ผลิตภัณฑ์สุขภาพ & โภชนาการ</span>
+            <span>ผลิตภัณฑ์ Nutrilite & โภชนาการ</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight mb-4">
-            Products & <span className="text-gradient-cyan">Nutrition Solutions</span>
+            Nutrilite <span className="text-gradient-cyan">Nutrition Solutions</span>
           </h2>
           <p className="text-slate-400 text-base sm:text-lg font-light leading-relaxed">
-            อาหารเสริมและผลิตภัณฑ์โภชนาการคัดสรรคุณภาพ ปลอดภัย มี อย. รับรอง ตรงตามความต้องการของร่างกายเพื่อเร่งผลลัพธ์
+            ผลิตภัณฑ์เสริมอาหารและโภชนาการคุณภาพสูงจาก Nutrilite คัดสรรเพื่อช่วยดูแลสุขภาพ เร่งการเผาผลาญ และเสริมมวลกล้ามเนื้อ
           </p>
         </div>
 
-        {/* Products Grid */}
+        {/* Products Grid (5 Columns on XL Screens) */}
         {loading ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[1, 2, 3, 4].map((n) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+            {[1, 2, 3, 4, 5].map((n) => (
               <div key={n} className="glass-panel p-6 rounded-3xl animate-pulse h-[450px]" />
             ))}
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
             {products.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
@@ -63,7 +63,7 @@ export default function ProductsSection() {
               <ShieldCheck className="w-6 h-6" />
             </div>
             <div className="text-center sm:text-left">
-              <h4 className="text-lg font-bold text-white font-kanit">การันตีความปลอดภัยและคุณภาพ 100%</h4>
+              <h4 className="text-lg font-bold text-white font-kanit">การันตีความปลอดภัยและคุณภาพ Nutrilite 100%</h4>
               <p className="text-sm text-slate-400 font-light">
                 ทุกผลิตภัณฑ์ผ่านการรับรองมาตรฐานสากล สามารถทักสอบถามวิธีจัดตารางการทานให้เหมาะกับเป้าหมายฟรีกับ benzaparfit
               </p>

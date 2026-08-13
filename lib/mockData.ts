@@ -101,65 +101,81 @@ export const MOCK_TRANSFORMATIONS: Transformation[] = [
 export const MOCK_PRODUCTS: Product[] = [
   {
     id: 'prod-1',
-    name: 'ProLean Protein Isolate Clean & Lean',
-    category: 'Protein & Lean Muscle',
-    description: 'เวย์โปรตีนไอโซเลทบริสุทธิ์สูง ดูดซึมไว อัดแน่นด้วยโปรตีน 27g ต่อซอง แคลอรีต่ำ ปราศจากไขมันและน้ำตาล',
+    name: 'BodyKey by Nutrilite',
+    category: 'Meal Replacement',
+    description: 'ผลิตภัณฑ์ทดแทนมื้ออาหาร สารอาหารครบ 5 หมู่ แคลอรีต่ำ ให้โปรตีน ใยอาหาร วิตามินและแร่ธาตุจำเป็น ช่วยควบคุมแคลอรีและดูแลรูปร่างอย่างปลอดภัย',
     benefits: [
-      'เสริมสร้างและซ่อมแซมมวลกล้ามเนื้อ',
-      'ช่วยให้อิ่มนาน ลดความอยากกินจุกจิกระหว่างวัน',
-      '0% Fat, 0% Added Sugar, Lactose Free',
-      'ผสม BCAAs ช่วยลดอาการล้าหลังออกกำลังกาย'
+      'สารอาหารครบถ้วน 5 หมู่ สามารถทดแทนมื้ออาหารได้จริง',
+      'คุมแคลอรีเพียง ~200 kcal ต่อมื้อ อิ่มท้องนาน',
+      'โปรตีนสูง พร้อมใยอาหารช่วยกระตุ้นการขับถ่าย',
+      '0% ไขมันทรานส์ ปราศจากสารกันเสีย'
     ],
-    dosage: 'ชง 1 ซอง ผสมน้ำเย็น 250-300 ml ทานหลังออกกำลังกาย หรือทดแทนมื้อเช้า',
+    dosage: 'ชง 1 ซอง ผสมน้ำเย็นหรือนมถั่วเหลือง 250 ml ทานทดแทนมื้อเช้า หรือมื้อเย็น',
     image_url: 'https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?auto=format&fit=crop&w=800&q=80',
     order_link: 'https://line.me/ti/p/@benzaparfit',
     featured: true
   },
   {
     id: 'prod-2',
-    name: 'MetaBurn Thermal Fat Igniter',
-    category: 'Fat Burner & Energy',
-    description: 'สูตรสารสกัดธรรมชาติกระตุ้น Thermogenesis ช่วยดึงไขมันเก่าออกมาเผาผลาญเป็นพลังงานตลอดทั้งวัน',
+    name: 'Nutrilite All Plant Protein',
+    category: 'Plant-Based Protein',
+    description: 'โปรตีนสกัดจากพืชธรรมชาติ 100% (ถั่วเหลือง, ข้าวสาลี, ถั่วลันเตา) ให้กรดอะมิโนจำเป็นครบถ้วน ปราศจากไขมันและโคเลสเตอรอล',
     benefits: [
-      'เพิ่มอัตราการเผาผลาญพลังงาน (BMR)',
-      'สกัดจากชาเขียว, L-Carnitine, และสารสกัดพริกไทยดำ',
-      'ช่วยเพิ่มสมาธิและความอึดในการออกกำลังกาย',
-      'ไม่ทำให้ใจสั่น ไม่กระตุกพลังงาน'
+      'โปรตีนสกัดจากพืช 100% ดูดซึมง่าย สบายท้อง',
+      'ให้กรดอะมิโนจำเป็นครบถ้วนทั้ง 9 ชนิด',
+      '0% Cholesterol, 0% Fat, ปราศจากน้ำตาลแลคโตส',
+      'ช่วยซ่อมแซมและเสริมสร้างมวลกล้ามเนื้อให้ฟิตแอนด์เฟิร์ม'
     ],
-    dosage: 'รับประทาน 1-2 แคปซูล ก่อนอาหารเช้า หรือก่อนออกกำลังกาย 30 นาที',
-    image_url: 'https://images.unsplash.com/photo-1584017911766-d451b3d0e843?auto=format&fit=crop&w=800&q=80',
+    dosage: 'ชง 2 ช้อนตวง (10g โปรตีน) ผสมน้ำเย็นหรือเครื่องดื่มตามชอบ วันละ 1-2 ครั้ง',
+    image_url: 'https://images.unsplash.com/photo-1593095940071-007dd245818d?auto=format&fit=crop&w=800&q=80',
     order_link: 'https://line.me/ti/p/@benzaparfit',
     featured: true
   },
   {
     id: 'prod-3',
-    name: 'FiberGut Daily Detox & Prebiotics',
-    category: 'Digestive & Gut Health',
-    description: 'ไฟเบอร์พรีไบโอติกส์เข้มข้น ปรับสมดุลจุลินทรีย์ในลำไส้ ลดอาการท้องผูก หน้าท้องยุบ ล้างสารพิษสะสม',
+    name: 'Nutrilite Double X Phytoblend',
+    category: 'Multivitamins & Phytonutrients',
+    description: 'วิตามินรวม เกลือแร่รวม และสารสกัดไฟโตนิวเทรียนท์จากพืช 5 สี 22 ชนิด ช่วยต่อต้านอนุมูลอิสระ ชะลอวัย และฟื้นฟูเซลล์ร่างกาย',
     benefits: [
-      'ปรับระบบขับถ่ายให้เป็นปกติทุกเช้า',
-      'อุ้มน้ำ ขับไขมันตกค้างในลำไส้ใหญ่',
-      'ช่วยให้ผิวพรรณสดใส ลดการเกิดสิว',
-      'รสชาติอร่อย ทานง่าย ไม่ปวดบิด'
+      'วิตามินรวม 12 ชนิด + เกลือแร่รวม 10 ชนิด',
+      'เข้มข้นด้วยสารสกัดไฟโตนิวเทรียนท์จากพืชหลากสี 22 ชนิด',
+      'ช่วยต่อต้านอนุมูลอิสระและปกป้องเซลล์จากการถูกทำลาย',
+      'เพิ่มภูมิคุ้มกันและความสดชื่น ตื่นมาไม่อ่อนเพลีย'
     ],
-    dosage: 'ชง 1 ซองกับน้ำเย็น 200 ml ดื่มก่อนนอนวันละ 1 ครั้ง',
-    image_url: 'https://images.unsplash.com/photo-1550572017-edf706cf4646?auto=format&fit=crop&w=800&q=80',
+    dosage: 'รับประทานอย่างละ 1 เม็ด (วิตามิน, เกลือแร่, ไฟโตนิวเทรียนท์) พร้อมมื้ออาหาร วันละ 2 ครั้ง',
+    image_url: 'https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=800&q=80',
+    order_link: 'https://line.me/ti/p/@benzaparfit',
+    featured: true
+  },
+  {
+    id: 'prod-4',
+    name: 'Nutrilite Salmon Omega-3 Complex',
+    category: 'Essential Fatty Acids',
+    description: 'น้ำมันปลาแซลมอนสกัดบริสุทธิ์ ให้กรดไขมันจำเป็นกลุ่มโอเมก้า-3 (EPA & DHA) ช่วยบำรุงหัวใจ สมอง หลอดเลือด และลดการอักเสบในร่างกาย',
+    benefits: [
+      'อุดมด้วย EPA & DHA สกัดบริสุทธิ์จากปลาแซลมอนธรรมชาติ',
+      'ช่วยลดระดับไตรกลีเซอไรด์และไขมันเลวในเลือด',
+      'บำรุงระบบประสาท สมอง และสายตา',
+      'ลดอาการอักเสบของข้อต่อและกล้ามเนื้อหลังออกกำลังกาย'
+    ],
+    dosage: 'รับประทานวันละ 1-2 แคปซูล พร้อมมื้ออาหาร',
+    image_url: 'https://images.unsplash.com/photo-1584017911766-d451b3d0e843?auto=format&fit=crop&w=800&q=80',
     order_link: 'https://line.me/ti/p/@benzaparfit',
     featured: false
   },
   {
-    id: 'prod-4',
-    name: 'VitalMulti 360 Complex',
-    category: 'Vitamins & Health Maintenance',
-    description: 'วิตามินและแร่ธาตุรวม 24 ชนิด เสริมภูมิคุ้มกัน ชะลอวัย และเพิ่มความสดชื่น เหมาะสำหรับผู้ที่คุมอาหารหนัก',
+    id: 'prod-5',
+    name: 'Nutrilite Green-T Plus',
+    category: 'Fat Burner & EGCG',
+    description: 'สารสกัดจากชาเขียวปราศจากคาเฟอีน อุดมด้วย EGCG เข้มข้น ช่วยเพิ่มอัตราการเผาผลาญไขมันสะสม สลายไขมันหน้าท้อง และคุมระดับน้ำตาล',
     benefits: [
-      'ป้องกันภาวะขาดวิตามินช่วงคุมน้ำหนัก',
-      'ช่วยบำรุงระบบประสาทและการนอนหลับ',
-      'มีต้านอนุมูลอิสระสูง ป้องกันเซลล์เสื่อม',
-      'บำรุงผม เล็บ และผิวพรรณ'
+      'มีสาร EGCG สูง สกัดชาเขียวเทคโนโลยี GreenSelect Phytosome',
+      'ช่วยเร่งอัตราการเผาผลาญพลังงานและไขมันสะสม (Thermogenesis)',
+      'สลายไขมันส่วนเกินบริเวณหน้าท้องและรอบเอว',
+      'ปราศจากคาเฟอีน ไม่ทำให้ใจสั่น นอนหลับสบาย'
     ],
-    dosage: 'รับประทาน 1 เม็ดพร้อมมื้ออาหารเช้า',
-    image_url: 'https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=800&q=80',
+    dosage: 'รับประทาน 1 เม็ด พร้อมมื้ออาหารเช้า และ 1 เม็ด พร้อมมื้ออาหารเย็น',
+    image_url: 'https://images.unsplash.com/photo-1550572017-edf706cf4646?auto=format&fit=crop&w=800&q=80',
     order_link: 'https://line.me/ti/p/@benzaparfit',
     featured: false
   }
@@ -204,9 +220,9 @@ export const MOCK_RESOURCES: Resource[] = [
   },
   {
     id: 'res-4',
-    title: 'สไลด์แนะนำกลุ่มผลิตภัณฑ์เสริมอาหาร ProLean & MetaBurn',
+    title: 'สไลด์แนะนำกลุ่มผลิตภัณฑ์ Nutrilite Health & Slimming Set',
     category: 'Product Slides',
-    description: 'ข้อมูลเชิงลึกทางวิทยาศาสตร์ กลไกการทำงานของสารสกัด และตารางเวลาการรับประทานคู่กับการออกกำลังกาย',
+    description: 'ข้อมูลเชิงลึกทางวิทยาศาสตร์ กลไกการทำงานของ Nutrilite BodyKey, All Plant Protein, Double X, Fish Oil & Green-T Plus',
     pdf_url: 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf',
     thumbnail_url: 'https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80',
     download_count: 650,
