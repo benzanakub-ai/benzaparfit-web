@@ -111,7 +111,7 @@ export const MOCK_PRODUCTS: Product[] = [
       '0% ไขมันทรานส์ ปราศจากสารกันเสีย'
     ],
     dosage: 'ชง 1 ซอง ผสมน้ำเย็นหรือนมถั่วเหลือง 250 ml ทานทดแทนมื้ออาหาร',
-    image_url: 'https://images.unsplash.com/photo-1579722821273-0f6c7d44362f?auto=format&fit=crop&w=800&q=80',
+    image_url: '/images/nutrilite_bodykey.png',
     order_link: 'https://line.me/ti/p/@benzaparfit',
     featured: true
   },
@@ -127,7 +127,7 @@ export const MOCK_PRODUCTS: Product[] = [
       'ช่วยซ่อมแซมและเสริมสร้างมวลกล้ามเนื้อให้ลีนกระชับ'
     ],
     dosage: 'ชง 2 ช้อนตวง (โปรตีน 16g) ผสมน้ำเย็นหรือเครื่องดื่มตามชอบ วันละ 1-2 ครั้ง',
-    image_url: 'https://images.unsplash.com/photo-1593095940071-007dd245818d?auto=format&fit=crop&w=800&q=80',
+    image_url: '/images/nutrilite_all_plant.png',
     order_link: 'https://line.me/ti/p/@benzaparfit',
     featured: true
   },
@@ -143,7 +143,7 @@ export const MOCK_PRODUCTS: Product[] = [
       'เสริมภูมิคุ้มกันร่างกายและลดอาการอ่อนเพลีย'
     ],
     dosage: 'รับประทานอย่างละ 1 เม็ด (วิตามิน, เกลือแร่, ไฟโตนิวเทรียนท์) พร้อมมื้ออาหาร วันละ 2 ครั้ง',
-    image_url: 'https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&fit=crop&w=800&q=80',
+    image_url: '/images/nutrilite_double_x.png',
     order_link: 'https://line.me/ti/p/@benzaparfit',
     featured: true
   },
@@ -159,7 +159,7 @@ export const MOCK_PRODUCTS: Product[] = [
       'ลดการอักเสบของกล้ามเนื้อและข้อต่อหลังออกกำลังกาย'
     ],
     dosage: 'รับประทานวันละ 1-2 แคปซูล พร้อมมื้ออาหาร',
-    image_url: 'https://images.unsplash.com/photo-1584017911766-d451b3d0e843?auto=format&fit=crop&w=800&q=80',
+    image_url: '/images/nutrilite_fish_oil.png',
     order_link: 'https://line.me/ti/p/@benzaparfit',
     featured: false
   },
@@ -175,7 +175,7 @@ export const MOCK_PRODUCTS: Product[] = [
       'ช่วยให้การดูดซึมสารอาหารและโปรตีนมีประสิทธิภาพสูงสุด'
     ],
     dosage: 'รับประทานวันละ 1-2 แคปซูล พร้อมมื้ออาหาร',
-    image_url: 'https://images.unsplash.com/photo-1550572017-edf706cf4646?auto=format&fit=crop&w=800&q=80',
+    image_url: '/images/nutrilite_post_b.png',
     order_link: 'https://line.me/ti/p/@benzaparfit',
     featured: false
   },
@@ -191,7 +191,7 @@ export const MOCK_PRODUCTS: Product[] = [
       '0% คาเฟอีน ไม่ทำให้ใจสั่น ไม่กระทบการนอนหลับ'
     ],
     dosage: 'รับประทาน 1 เม็ด พร้อมมื้ออาหารเช้า และ 1 เม็ด พร้อมมื้ออาหารเย็น',
-    image_url: 'https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=800&q=80',
+    image_url: '/images/nutrilite_green_t_plus.png',
     order_link: 'https://line.me/ti/p/@benzaparfit',
     featured: false
   }
