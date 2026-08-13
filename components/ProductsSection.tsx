@@ -25,7 +25,7 @@ export default function ProductsSection() {
       {/* Background radial glow */}
       <div className="absolute top-1/3 left-1/3 w-[600px] h-[600px] bg-cyan-500/5 rounded-full blur-[140px] pointer-events-none" />
 
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-[1500px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
@@ -41,15 +41,15 @@ export default function ProductsSection() {
           </p>
         </div>
 
-        {/* Products Grid (5 Columns on XL Screens) */}
+        {/* Products Grid (6 Columns on 2XL Screens) */}
         {loading ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
-            {[1, 2, 3, 4, 5].map((n) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-6 gap-6">
+            {[1, 2, 3, 4, 5, 6].map((n) => (
               <div key={n} className="glass-panel p-6 rounded-3xl animate-pulse h-[450px]" />
             ))}
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-6 gap-6">
             {products.map((product) => (
               <ProductCard key={product.id} product={product} />
             ))}
