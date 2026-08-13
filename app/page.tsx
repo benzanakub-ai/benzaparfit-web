@@ -1,6 +1,5 @@
 import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/HeroSection';
-import HeroCarousel from '@/components/HeroCarousel';
 import AboutSection from '@/components/AboutSection';
 import TransformationsSection from '@/components/TransformationsSection';
 import ProductsSection from '@/components/ProductsSection';
@@ -14,7 +13,6 @@ export default function Home() {
     <main className="min-h-screen bg-slate-950 text-slate-100 relative">
       <Navbar />
       <HeroSection />
-      <HeroCarousel />
       <AboutSection />
       <TransformationsSection />
       <ProductsSection />

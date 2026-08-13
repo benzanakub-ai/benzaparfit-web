@@ -1,11 +1,12 @@
 'use client';
 
 import React from 'react';
+import HeroCarousel from './HeroCarousel';
 import { ArrowDown, Flame, FileText, Sparkles, Users, Award, ShieldCheck } from 'lucide-react';
 
 export default function HeroSection() {
   return (
-    <section id="hero" className="relative min-h-screen pt-32 pb-20 flex items-center justify-center overflow-hidden bg-hero-gradient">
+    <section id="hero" className="relative min-h-screen pt-28 pb-20 flex items-center justify-center overflow-hidden bg-hero-gradient">
       
       {/* Background Radial Glow Effects */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-emerald-500/10 rounded-full blur-[120px] pointer-events-none animate-pulse-glow" />
@@ -14,8 +15,13 @@ export default function HeroSection() {
       {/* Grid Pattern Overlay */}
       <div className="absolute inset-0 bg-[linear-gradient(to_right,#1e293b15_1px,transparent_1px),linear-gradient(to_bottom,#1e293b15_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_40%,#000_70%,transparent_100%)] pointer-events-none" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-10">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center z-10 w-full">
         
+        {/* Top Image Carousel Slider */}
+        <div className="mb-12">
+          <HeroCarousel />
+        </div>
+
         {/* Top Badge */}
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900/80 border border-emerald-500/30 text-emerald-400 text-xs sm:text-sm font-semibold tracking-wide backdrop-blur-md mb-8 shadow-lg shadow-emerald-500/10 animate-bounce-slow">
           <Sparkles className="w-4 h-4 text-emerald-400" />
